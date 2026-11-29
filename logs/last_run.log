@@ -1,5 +1,12 @@
-2026-11-29 12:41:28,358 [INFO] === NWS Alert Bot (Puget Sound) ===
-2026-11-29 12:41:28,975 [INFO] NWS WA: 11 active alerts
-2026-11-29 12:41:28,976 [INFO] NWS: 0 postable products in 0 hazards
-2026-11-29 12:41:29,164 [INFO] USGS: 0 quakes M3.0+ in 24 h
-2026-11-29 12:41:29,165 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=5
+2026-11-29 20:58:24,549 [INFO] === NWS Alert Bot (Puget Sound) ===
+2026-11-29 20:58:25,066 [INFO] NWS WA: 7 active alerts
+2026-11-29 20:58:25,067 [INFO] NWS: 1 postable products in 1 hazards
+2026-11-29 20:58:25,068 [INFO] [standby] would post wa:KSEW.CF.W.0011.2026
+💧 Coastal Flood Warning 📍
+City of Seattle; Lowlands of Pierce and Southern King Counties
+Until Mon 1 PM PST
+Significant coastal flooding expected. Inundation of 2.5 to 3 feet above ground level is possible along shorelines and low- lying coastal…
+#WAwx
+
+2026-11-29 20:58:25,310 [INFO] USGS: 0 quakes M3.0+ in 24 h
+2026-11-29 20:58:25,311 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=6
