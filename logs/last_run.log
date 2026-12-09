@@ -1,5 +1,13 @@
-2026-12-08 17:05:34,666 [INFO] === NWS Alert Bot (Puget Sound) ===
-2026-12-08 17:05:35,048 [INFO] NWS WA: 11 active alerts
-2026-12-08 17:05:35,048 [INFO] NWS: 0 postable products in 0 hazards
-2026-12-08 17:05:35,190 [INFO] USGS: 0 quakes M3.0+ in 24 h
-2026-12-08 17:05:35,212 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=5
+2026-12-09 02:44:57,876 [INFO] === NWS Alert Bot (Puget Sound) ===
+2026-12-09 02:44:58,406 [INFO] NWS WA: 14 active alerts
+2026-12-09 02:44:58,407 [INFO] NWS: 3 postable products in 1 hazards
+2026-12-09 02:44:58,408 [INFO] [standby] would post wa:KSEW.WS.A.0007.2026
+❄️ Winter Storm Watch 📍
+Cascades of Southern King County; Cascades of Snohomish and Northern King Counties +more
+Until Fri 10 PM PST
+Heavy snow possible. Total snow accumulations up to 8 to 16 inches possible. Winds could gust as high as 45 mph.
+https://www.weather.gov/sew/
+#WAwx
+
+2026-12-09 02:44:58,487 [INFO] USGS: 0 quakes M3.0+ in 24 h
+2026-12-09 02:44:58,488 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=6
