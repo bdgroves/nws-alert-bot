@@ -1,13 +1,5 @@
-2026-12-25 23:27:57,056 [INFO] === NWS Alert Bot (Puget Sound) ===
-2026-12-25 23:27:57,591 [INFO] NWS WA: 33 active alerts
-2026-12-25 23:27:57,592 [INFO] NWS: 3 postable products in 1 hazards
-2026-12-25 23:27:57,593 [INFO] [standby] would post wa:KSEW.HW.W.0005.2026
-💨 High Wind Warning 📍
-Foothills and Valleys of Central King County; Foothills and Valleys of Snohomish and Northern King Counties +more
-Until Sat 11 AM PST
-Southeast winds 25 to 40 mph with gusts up to 55 to 65 mph expected.
-https://www.weather.gov/sew/
-#WAwx
-
-2026-12-25 23:27:57,974 [INFO] USGS: 0 quakes M3.0+ in 24 h
-2026-12-25 23:27:57,975 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=14
+2026-12-26 03:18:05,849 [INFO] === NWS Alert Bot (Puget Sound) ===
+2026-12-26 03:18:06,451 [INFO] NWS WA: 33 active alerts
+2026-12-26 03:18:06,453 [INFO] NWS: 3 postable products in 1 hazards
+2026-12-26 03:18:06,690 [INFO] USGS: 0 quakes M3.0+ in 24 h
+2026-12-26 03:18:06,691 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=14
