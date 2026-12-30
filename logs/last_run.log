@@ -1,5 +1,5 @@
-2026-12-29 19:02:51,945 [INFO] === NWS Alert Bot (Puget Sound) ===
-2026-12-29 19:02:52,483 [INFO] NWS WA: 16 active alerts
-2026-12-29 19:02:52,484 [INFO] NWS: 0 postable products in 0 hazards
-2026-12-29 19:02:52,883 [INFO] USGS: 0 quakes M3.0+ in 24 h
-2026-12-29 19:02:52,884 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=14
+2026-12-30 00:29:52,768 [INFO] === NWS Alert Bot (Puget Sound) ===
+2026-12-30 00:29:53,402 [INFO] NWS WA: 14 active alerts
+2026-12-30 00:29:53,403 [INFO] NWS: 0 postable products in 0 hazards
+2026-12-30 00:29:53,619 [INFO] USGS: 0 quakes M3.0+ in 24 h
+2026-12-30 00:29:53,620 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=14
